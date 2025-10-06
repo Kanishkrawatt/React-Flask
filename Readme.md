@@ -1,6 +1,6 @@
 # Customized Learning Resources Dashboard
 
-Build a dashboard that aggregates learning resources from different platforms and presents them to the user based on their preferences, learning style, and areas of interest.
+Build a dashboard that aggregates learning resources from different platforms and presents them to the user based on their preferences, learning style, and areas of interest
 
 ## Getting Started
 
@@ -58,3 +58,5 @@ flask --app server.py run
 or 
 python -m flask --app server.py run
 ```
+
+
